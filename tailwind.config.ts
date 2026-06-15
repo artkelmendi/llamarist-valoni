@@ -17,18 +17,18 @@ const config: Config = {
           600: "#26262e",
         },
         brand: {
-          DEFAULT: "#ff2e3b",
-          50: "#fff1f1",
-          100: "#ffe0e1",
-          400: "#ff5a64",
-          500: "#ff2e3b",
-          600: "#e11320",
-          700: "#bd0e19",
+          DEFAULT: "#2f6bff",
+          50: "#eef4ff",
+          100: "#dbe6ff",
+          400: "#5b8cff",
+          500: "#2f6bff",
+          600: "#1d52e0",
+          700: "#1740b4",
         },
         gold: {
-          DEFAULT: "#f5b042",
-          400: "#ffc561",
-          500: "#f5b042",
+          DEFAULT: "#38bdf8",
+          400: "#56ccfb",
+          500: "#38bdf8",
         },
       },
       fontFamily: {
@@ -36,7 +36,7 @@ const config: Config = {
         display: ["Sora", "Inter", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        glow: "0 0 0 1px rgba(255,46,59,0.25), 0 18px 60px -12px rgba(255,46,59,0.45)",
+        glow: "0 0 0 1px rgba(47,107,255,0.28), 0 18px 60px -12px rgba(47,107,255,0.5)",
         card: "0 24px 60px -28px rgba(0,0,0,0.85)",
       },
       backgroundImage: {

@@ -1,6 +1,6 @@
 "use client";
 
-import { Wrench, Instagram, Facebook, Phone } from "lucide-react";
+import { Car, Instagram, Facebook, Phone } from "lucide-react";
 import { site } from "@/lib/site";
 
 export default function Footer() {
@@ -11,14 +11,14 @@ export default function Footer() {
           <div>
             <a href="#" className="flex items-center gap-3">
               <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 shadow-glow">
-                <Wrench className="h-5 w-5 text-white" />
+                <Car className="h-5 w-5 text-white" />
               </span>
               <span className="font-display text-lg font-extrabold text-white">
                 Auto Llamarist <span className="text-brand-500">Valoni</span>
               </span>
             </a>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-zinc-400">
-              Mjeshtër i llamarinës dhe bojës. Riparojmë çdo markë — BMW, Audi, VW, Mercedes e më
+              Mjeshtër i llamarinës. Riparojmë çdo markë — BMW, Audi, VW, Mercedes e më
               shumë — me përkushtim dhe garanci.
             </p>
             <div className="mt-5 flex gap-3">
@@ -43,7 +43,7 @@ export default function Footer() {
               Shërbimet
             </h4>
             <ul className="mt-4 space-y-2.5 text-sm text-zinc-400">
-              {["Riparim llamarine", "Bojatisje", "Pas aksidenti", "Heqje gungash", "Pjesë të jashtme"].map(
+              {["Riparim llamarine", "Pas aksidenti", "Heqje gungash", "Saldim & punime", "Pjesë të jashtme"].map(
                 (l) => (
                   <li key={l}>
                     <a href="#sherbimet" className="transition-colors hover:text-white">

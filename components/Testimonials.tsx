@@ -8,7 +8,7 @@ const reviews = [
   {
     name: "Arben K.",
     car: "BMW Seria 5",
-    text: "Pata një gërvishtje të madhe në derë. Valoni e riparoi aq mirë sa s'e gjen dot ku ishte. Ngjyra e përputhur perfekt!",
+    text: "Pata një gungë e gërvishtje të madhe në derë. Valoni e riparoi aq mirë sa s'e gjen dot ku ishte. Punë perfekte!",
   },
   {
     name: "Fatlinda M.",

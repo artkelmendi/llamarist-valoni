@@ -3,11 +3,11 @@
 import { motion } from "framer-motion";
 import {
   Hammer,
-  SprayCan,
   CarFront,
   Sparkles,
   Wrench,
-  ShieldCheck,
+  Flame,
+  Gauge,
 } from "lucide-react";
 import Reveal from "./Reveal";
 
@@ -18,11 +18,6 @@ const services = [
     desc: "Rrafshim i gungave dhe deformimeve, rikthim i formës origjinale të karocerisë me precizion milimetrik.",
   },
   {
-    icon: SprayCan,
-    title: "Bojatisje & Lyerje",
-    desc: "Ngjyrë e përputhur 100% me kabinë moderne lyerjeje. Përfundim shkëlqyes që zgjat me vite.",
-  },
-  {
     icon: CarFront,
     title: "Riparim pas Aksidenti",
     desc: "Nga dëmtimet e vogla deri te ato të rënda — e kthejmë veturën si para aksidentit.",
@@ -30,17 +25,22 @@ const services = [
   {
     icon: Sparkles,
     title: "Heqje Gërvishtjesh & Gungash",
-    desc: "Heqje gungash pa bojë (PDR) dhe largim gërvishtjesh pa gjurmë, shpejt dhe pa kompromis.",
+    desc: "Heqje gungash pa gjurmë (PDR) dhe largim deformimesh, shpejt dhe pa kompromis.",
+  },
+  {
+    icon: Flame,
+    title: "Saldim & Punime Metalike",
+    desc: "Saldim profesional dhe punime metalike për pjesët e dëmtuara të karocerisë.",
+  },
+  {
+    icon: Gauge,
+    title: "Drejtim Shasie",
+    desc: "Drejtim dhe rikthim i shasisë e trupit pas përplasjeve, me kontroll të saktë të masave.",
   },
   {
     icon: Wrench,
     title: "Pjesë të Jashtme",
     desc: "Zëvendësim dhe montim i pjesëve të jashtme — parakolp, fenerë, dyer, kapakë e shumë më tepër.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Polishim & Mbrojtje",
-    desc: "Polishim profesional dhe mbrojtje e bojës që ruan shkëlqimin e veturës tuaj.",
   },
 ];
 

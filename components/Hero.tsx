@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Phone, Star, ShieldCheck, ArrowDown } from "lucide-react";
-import { site } from "@/lib/site";
+import { site, showcasePairs } from "@/lib/site";
 import BeforeAfter from "./BeforeAfter";
 
 const ease = [0.22, 1, 0.36, 1] as const;
@@ -50,7 +50,7 @@ export default function Hero() {
               className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-400"
             >
               Te <span className="font-semibold text-white">Auto Llamarist Valoni</span> riparojmë
-              llamarinën, heqim gunga e gërvishtje dhe bëjmë bojatisje profesionale që nuk dallohet.
+              llamarinën, heqim gunga e gërvishtje dhe rikthejmë formën origjinale të karocerisë.
               Saktësi, përkushtim dhe një përfundim që flet vetë.
             </motion.p>
 
@@ -106,7 +106,7 @@ export default function Hero() {
             className="relative"
           >
             <div className="absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-tr from-brand-600/30 via-transparent to-gold-500/20 blur-2xl" />
-            <BeforeAfter />
+            <BeforeAfter src={showcasePairs[1].src} />
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -118,7 +118,7 @@ export default function Hero() {
               </span>
               <div className="text-sm leading-tight">
                 <p className="font-semibold text-white">Përfundim pa kusur</p>
-                <p className="text-xs text-zinc-400">ngjyrë e përputhur 100%</p>
+                <p className="text-xs text-zinc-400">formë e rikthyer 100%</p>
               </div>
             </motion.div>
           </motion.div>

@@ -23,7 +23,7 @@ body {
 
 /* Custom selection */
 ::selection {
-  background: rgba(255, 46, 59, 0.35);
+  background: rgba(47, 107, 255, 0.38);
   color: #fff;
 }
 
@@ -35,7 +35,7 @@ body {
   background: #0c0c0f;
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(#ff2e3b, #bd0e19);
+  background: linear-gradient(#2f6bff, #1740b4);
   border-radius: 999px;
   border: 3px solid #0c0c0f;
 }
@@ -74,7 +74,7 @@ body {
 .bg-radial-spot {
   background-image: radial-gradient(
     600px circle at var(--x, 50%) var(--y, 0%),
-    rgba(255, 46, 59, 0.12),
+    rgba(47, 107, 255, 0.14),
     transparent 60%
   );
 }

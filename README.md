@@ -1,6 +1,6 @@
 # Auto Llamarist Valoni 🔧🚗
 
-Faqe interneti premium për **Auto Llamarist Valoni** — mjeshtër i llamarinës dhe bojës për
+Faqe interneti premium për **Auto Llamarist Valoni** — mjeshtër i llamarinës për
 BMW, Audi, VW, Mercedes dhe çdo markë tjetër.
 
 Ndërtuar me **Next.js 15**, **Tailwind CSS** dhe **Framer Motion**, me dizajn modern, animacione

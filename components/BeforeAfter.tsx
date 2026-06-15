@@ -7,21 +7,31 @@ import CarArt from "./CarArt";
 
 /**
  * Drag-to-reveal before/after comparison.
- * Pass `beforeSrc` / `afterSrc` (image URLs) when real photos are ready;
- * otherwise it falls back to the stylized CarArt illustration.
+ *
+ * Pass `src` to use one real photo for both sides — the "before" side gets a
+ * worn (desaturated/darkened) filter so the difference reads clearly. Or pass
+ * explicit `beforeSrc` / `afterSrc`. If an image fails to load, it falls back
+ * to the stylized CarArt illustration so the site never shows a broken image.
  */
 export default function BeforeAfter({
+  src,
   beforeSrc,
   afterSrc,
   className = "",
 }: {
+  src?: string;
   beforeSrc?: string;
   afterSrc?: string;
   className?: string;
 }) {
   const [pos, setPos] = useState(50);
+  const [beforeFailed, setBeforeFailed] = useState(false);
+  const [afterFailed, setAfterFailed] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
+
+  const after = afterSrc ?? src;
+  const before = beforeSrc ?? src;
 
   const move = useCallback((clientX: number) => {
     const el = ref.current;
@@ -47,9 +57,15 @@ export default function BeforeAfter({
     >
       {/* AFTER (full background) */}
       <div className="absolute inset-0">
-        {afterSrc ? (
+        {after && !afterFailed ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={afterSrc} alt="Pas riparimit" className="h-full w-full object-cover" />
+          <img
+            src={after}
+            alt="Pas riparimit"
+            className="h-full w-full object-cover"
+            onError={() => setAfterFailed(true)}
+            draggable={false}
+          />
         ) : (
           <CarArt variant="after" className="h-full w-full" />
         )}
@@ -63,9 +79,15 @@ export default function BeforeAfter({
         className="absolute inset-0 overflow-hidden"
         style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}
       >
-        {beforeSrc ? (
+        {before && !beforeFailed ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={beforeSrc} alt="Para riparimit" className="h-full w-full object-cover" />
+          <img
+            src={before}
+            alt="Para riparimit"
+            className="h-full w-full object-cover [filter:grayscale(0.85)_brightness(0.62)_contrast(1.05)]"
+            onError={() => setBeforeFailed(true)}
+            draggable={false}
+          />
         ) : (
           <CarArt variant="before" className="h-full w-full" />
         )}

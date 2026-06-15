@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Phone, Wrench } from "lucide-react";
+import { Menu, X, Phone, Car } from "lucide-react";
 import { site } from "@/lib/site";
 
 const links = [
@@ -42,7 +42,7 @@ export default function Navbar() {
           {/* Logo — drop the real logo image here later */}
           <a href="#" className="flex items-center gap-3">
             <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 shadow-glow">
-              <Wrench className="h-5 w-5 text-white" />
+              <Car className="h-5 w-5 text-white" />
             </span>
             <span className="leading-tight">
               <span className="block font-display text-base font-extrabold tracking-tight text-white">

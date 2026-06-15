@@ -3,11 +3,12 @@
 import Reveal from "./Reveal";
 import BeforeAfter from "./BeforeAfter";
 import { CheckCircle2 } from "lucide-react";
+import { showcasePairs } from "@/lib/site";
 
 const points = [
-  "Ngjyrë e përputhur me skaner profesional",
-  "Pa gjurmë, pa diferenca në dritë",
-  "Materiale dhe bojë cilësore",
+  "Rrafshim i saktë i gungave dhe deformimeve",
+  "Pa gjurmë, formë origjinale e rikthyer",
+  "Materiale dhe punim cilësor",
   "Garanci në çdo punim",
 ];
 
@@ -51,7 +52,7 @@ export default function Showcase() {
 
           <Reveal delay={0.1}>
             {/* When real photos arrive: <BeforeAfter beforeSrc="/work/1-before.jpg" afterSrc="/work/1-after.jpg" /> */}
-            <BeforeAfter />
+            <BeforeAfter src={showcasePairs[0].src} />
           </Reveal>
         </div>
       </div>

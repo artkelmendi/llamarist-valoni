@@ -35,9 +35,9 @@ export default function CarArt({
         <linearGradient id={`body-${uid}`} x1="0" y1="0" x2="0" y2="1">
           {after ? (
             <>
-              <stop offset="0" stopColor="#ff6b73" />
-              <stop offset="0.35" stopColor="#ff2e3b" />
-              <stop offset="1" stopColor="#a60d16" />
+              <stop offset="0" stopColor="#6f9bff" />
+              <stop offset="0.35" stopColor="#2f6bff" />
+              <stop offset="1" stopColor="#11338f" />
             </>
           ) : (
             <>
@@ -56,7 +56,7 @@ export default function CarArt({
         <radialGradient id={`spot-${uid}`} cx="50%" cy="20%" r="70%">
           <stop
             offset="0"
-            stopColor={after ? "rgba(255,90,100,0.30)" : "rgba(255,255,255,0.05)"}
+            stopColor={after ? "rgba(91,140,255,0.32)" : "rgba(255,255,255,0.05)"}
           />
           <stop offset="1" stopColor="rgba(0,0,0,0)" />
         </radialGradient>
@@ -97,7 +97,7 @@ export default function CarArt({
              L 96 308
              C 86 308, 80 302, 80 294 Z"
           fill={`url(#body-${uid})`}
-          stroke={after ? "#7a0a12" : "#2c2c30"}
+          stroke={after ? "#0a2a7a" : "#2c2c30"}
           strokeWidth="1.5"
         />
 
@@ -108,7 +108,7 @@ export default function CarArt({
              L 462 195
              C 512 196, 548 208, 576 232
              Z"
-          fill={after ? "#2a0d12" : "#26262b"}
+          fill={after ? "#0d1733" : "#26262b"}
         />
         {/* Glass front */}
         <path
@@ -133,7 +133,7 @@ export default function CarArt({
         {/* Body crease / highlight */}
         <path
           d="M150 270 L 700 262"
-          stroke={after ? "#ffd0d3" : "#88888e"}
+          stroke={after ? "#cfe0ff" : "#88888e"}
           strokeOpacity={after ? 0.7 : 0.4}
           strokeWidth="2.5"
         />
@@ -144,7 +144,7 @@ export default function CarArt({
           fill={after ? "#fff7e0" : "#3d3d42"}
         />
         {/* Taillight */}
-        <rect x="86" y="262" width="16" height="20" rx="3" fill={after ? "#ff5a64" : "#5a3033"} />
+        <rect x="86" y="262" width="16" height="20" rx="3" fill={after ? "#5b8cff" : "#5a3033"} />
       </g>
 
       {/* Wheels */}
