@@ -14,7 +14,7 @@ export default function Footer() {
                 <Wrench className="h-5 w-5 text-white" />
               </span>
               <span className="font-display text-lg font-extrabold text-white">
-                Auto Llamarist <span className="text-brand-500">Luani</span>
+                Auto Llamarist <span className="text-brand-500">Valoni</span>
               </span>
             </a>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-zinc-400">
@@ -73,7 +73,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-zinc-500 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} Auto Llamarist Luani. Të gjitha të drejtat e rezervuara.
+            © {new Date().getFullYear()} Auto Llamarist Valoni. Të gjitha të drejtat e rezervuara.
           </p>
           <p>Punuar me përkushtim · Prishtinë, Kosovë</p>
         </div>

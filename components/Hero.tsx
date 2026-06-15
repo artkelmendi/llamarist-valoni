@@ -49,7 +49,7 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.16, ease }}
               className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-400"
             >
-              Te <span className="font-semibold text-white">Auto Llamarist Luani</span> riparojmë
+              Te <span className="font-semibold text-white">Auto Llamarist Valoni</span> riparojmë
               llamarinën, heqim gunga e gërvishtje dhe bëjmë bojatisje profesionale që nuk dallohet.
               Saktësi, përkushtim dhe një përfundim që flet vetë.
             </motion.p>

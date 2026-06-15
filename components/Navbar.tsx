@@ -46,7 +46,7 @@ export default function Navbar() {
             </span>
             <span className="leading-tight">
               <span className="block font-display text-base font-extrabold tracking-tight text-white">
-                Auto Llamarist <span className="text-brand-500">Luani</span>
+                Auto Llamarist <span className="text-brand-500">Valoni</span>
               </span>
               <span className="block text-[10px] uppercase tracking-[0.28em] text-zinc-500">
                 {site.tagline}

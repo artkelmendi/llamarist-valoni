@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Auto Llamarist Luani — Riparim Llamarine & Bojatisje Profesionale",
+  title: "Auto Llamarist Valoni — Riparim Llamarine & Bojatisje Profesionale",
   description:
-    "Auto Llamarist Luani — mjeshtër i llamarinës dhe bojës për BMW, Audi, VW, Mercedes dhe çdo markë tjetër. Riparim pas aksidenti, heqje gungash e gërvishtjesh, lyerje profesionale. Vetura juaj si e re.",
+    "Auto Llamarist Valoni — mjeshtër i llamarinës dhe bojës për BMW, Audi, VW, Mercedes dhe çdo markë tjetër. Riparim pas aksidenti, heqje gungash e gërvishtjesh, lyerje profesionale. Vetura juaj si e re.",
   keywords: [
     "llamarist",
     "auto llamarist",
@@ -15,10 +15,10 @@ export const metadata: Metadata = {
     "Audi",
     "Volkswagen",
     "Mercedes",
-    "Luani",
+    "Valoni",
   ],
   openGraph: {
-    title: "Auto Llamarist Luani",
+    title: "Auto Llamarist Valoni",
     description:
       "Mjeshtër i llamarinës dhe bojës — vetura juaj si e re. BMW, Audi, VW, Mercedes dhe më shumë.",
     type: "website",

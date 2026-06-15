@@ -8,5 +8,5 @@ Pas ngarkimit, hap `components/Brands.tsx` dhe zëvendëso tekstin me imazhet:
 <img src={`/logos/${b.toLowerCase()}.svg`} alt={b} className="h-9 w-auto opacity-70 hover:opacity-100" />
 ```
 
-Logoja kryesore e biznesit (Auto Llamarist Luani) mund të vendoset si
+Logoja kryesore e biznesit (Auto Llamarist Valoni) mund të vendoset si
 `/public/logo.svg` dhe të zëvendësohet ikona te `components/Navbar.tsx` dhe `components/Footer.tsx`.
