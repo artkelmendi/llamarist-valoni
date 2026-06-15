@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #08080a;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: #f4f4f5;
+  overflow-x: hidden;
+}
+
+/* Custom selection */
+::selection {
+  background: rgba(255, 46, 59, 0.35);
+  color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 11px;
+}
+::-webkit-scrollbar-track {
+  background: #0c0c0f;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#ff2e3b, #bd0e19);
+  border-radius: 999px;
+  border: 3px solid #0c0c0f;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-zinc-300 backdrop-blur;
+  }
+
+  .btn-primary {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-gradient-to-b from-brand-500 to-brand-700 px-7 py-3.5 text-sm font-semibold text-white shadow-glow transition-transform duration-300 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.02] px-7 py-3.5 text-sm font-semibold text-zinc-100 backdrop-blur transition-colors duration-300 hover:border-white/30 hover:bg-white/[0.06];
+  }
+
+  .glass-card {
+    @apply rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-xl;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-white via-zinc-200 to-zinc-500 bg-clip-text text-transparent;
+  }
+
+  .text-gradient-brand {
+    @apply bg-gradient-to-r from-brand-400 via-brand-500 to-gold-500 bg-clip-text text-transparent;
+  }
+}
+
+/* Subtle radial vignette helper */
+.bg-radial-spot {
+  background-image: radial-gradient(
+    600px circle at var(--x, 50%) var(--y, 0%),
+    rgba(255, 46, 59, 0.12),
+    transparent 60%
+  );
+}
+
+/* Hide native range thumb styling for before/after */
+.ba-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+.ba-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 100%;
+  width: 44px;
+  cursor: ew-resize;
+}
+.ba-range::-moz-range-thumb {
+  height: 100%;
+  width: 44px;
+  border: 0;
+  background: transparent;
+  cursor: ew-resize;
+}
